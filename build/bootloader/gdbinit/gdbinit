@@ -1,0 +1,2 @@
+source D:/work/cvtest/spi_basic/build/bootloader/gdbinit/symbols
+source D:/work/cvtest/spi_basic/build/bootloader/gdbinit/connect
